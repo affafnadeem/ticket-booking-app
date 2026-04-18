@@ -1,7 +1,15 @@
 # 🎟️ Ticket Booking App
 
-> Discover and book tickets for events, concerts, movies & transport — a sleek mobile app built with **React Native (Expo)** featuring a stunning dark theme with cyan & pink accents.
+> Book tickets for movies, concerts, comedy shows & transport — all in one place.
+> A sleek **React Native (Expo)** mobile app with a stunning dark theme, cyan & pink accents, and instant booking confirmation.
 
+![React Native](https://img.shields.io/badge/React_Native-0.74-61DAFB?style=flat&logo=react)
+![Expo](https://img.shields.io/badge/Expo-51.0-000020?style=flat&logo=expo)
+![SQLite](https://img.shields.io/badge/Database-SQLite-003B57?style=flat&logo=sqlite)
+![Platform](https://img.shields.io/badge/Platform-iOS%20%7C%20Android%20%7C%20Web-00FFFF?style=flat)
+![License](https://img.shields.io/badge/license-MIT-green?style=flat)
+
+---
 
 
 
